@@ -84,11 +84,11 @@ week3-password-cracking/
 
 ## 🎥 Video Walkthrough
 
-A full video walkthrough of this lab setup is posted on LinkedIn: 🔗 [Watch here](PASTE_LINKEDIN_URL_HERE)
+A full video walkthrough of this lab setup is posted on LinkedIn: 🔗 [Watch here](https://lnkd.in/p/gxCawdXF)
 
 ## 🙏 Acknowledgements
 
-Special thanks to **Networkwalks** and my instructor **Waqas Karim (CCIE)**
+Special thanks to [**Networkwalks**](https://www.linkedin.com/company/networkwalks/) and my instructor [**Waqas Karim (CCIE)**](https://www.linkedin.com/in/waqaskarim/)
 for the guidance throughout this lab.
 
 ## 👤 Author
