@@ -100,5 +100,5 @@ Cybersecurity & Ethical Hacking Intern — Networkwalks
 
 - **Internship:** Cybersecurity Internship
 - **Week:** 03
-- **Project:** Cybersecurity & Pentesting Lab Setup
+- **Project:** Password Cracking
 - **Organization:** Networkwalks
