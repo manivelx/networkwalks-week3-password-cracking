@@ -1,14 +1,11 @@
-<h1 align="center">Networkwalks · Week 03</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=C2410C&center=true&vCenter=true&width=900&lines=JOHN-THE-RIPPER%20%20%C2%B7%20%20PASSWORD-AUDIT%20%20%C2%B7%20%20KALI-LINUX%20%20%C2%B7%20%20SECURITY-LAB" alt="JOHN-THE-RIPPER, PASSWORD-AUDIT, KALI-LINUX, SECURITY-LAB" />
+  <img src="./readme-banner.svg" alt="Networkwalks · Week 03 — PASSWORD RECOVERY · HASH ANALYSIS · CONTROLLED LABS" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JOHN-THE-RIPPER-171717?style=for-the-badge&labelColor=C2410C" alt="JOHN THE RIPPER" />
-  <img src="https://img.shields.io/badge/PASSWORD-AUDIT-171717?style=for-the-badge&labelColor=C2410C" alt="PASSWORD AUDIT" />
-  <img src="https://img.shields.io/badge/KALI-LINUX-171717?style=for-the-badge&labelColor=C2410C" alt="KALI LINUX" />
-  <img src="https://img.shields.io/badge/SECURITY-LAB-171717?style=for-the-badge&labelColor=C2410C" alt="SECURITY LAB" />
+  <img src="https://img.shields.io/badge/John_the_Ripper-171717?style=for-the-badge&labelColor=C2410C" alt="John the Ripper" />
+  <img src="https://img.shields.io/badge/Password_Auditing-171717?style=for-the-badge&labelColor=C2410C" alt="Password Auditing" />
+  <img src="https://img.shields.io/badge/Kali_Linux-171717?style=for-the-badge&labelColor=C2410C" alt="Kali Linux" />
 </p>
 
 <p align="center">
