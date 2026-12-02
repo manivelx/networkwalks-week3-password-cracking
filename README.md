@@ -1,14 +1,14 @@
 <h1 align="center">Networkwalks · Week 03</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=PASSWORD-SECURITY%20%20%C2%B7%20%20HASHCAT%20%20%C2%B7%20%20JOHN-THE-RIPPER%20%20%C2%B7%20%20KALI-LINUX" alt="password-security, hashcat, john-the-ripper, kali-linux" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=C2410C&center=true&vCenter=true&width=900&lines=JOHN-THE-RIPPER%20%20%C2%B7%20%20PASSWORD-AUDIT%20%20%C2%B7%20%20KALI-LINUX%20%20%C2%B7%20%20SECURITY-LAB" alt="JOHN-THE-RIPPER, PASSWORD-AUDIT, KALI-LINUX, SECURITY-LAB" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PASSWORD-SECURITY-171717?style=for-the-badge&labelColor=E53935" alt="password-security" />
-  <img src="https://img.shields.io/badge/HASHCAT-171717?style=for-the-badge&labelColor=E53935" alt="hashcat" />
-  <img src="https://img.shields.io/badge/JOHN-THE-RIPPER-171717?style=for-the-badge&labelColor=E53935" alt="john-the-ripper" />
-  <img src="https://img.shields.io/badge/KALI-LINUX-171717?style=for-the-badge&labelColor=E53935" alt="kali-linux" />
+  <img src="https://img.shields.io/badge/JOHN-THE-RIPPER-171717?style=for-the-badge&labelColor=C2410C" alt="JOHN THE RIPPER" />
+  <img src="https://img.shields.io/badge/PASSWORD-AUDIT-171717?style=for-the-badge&labelColor=C2410C" alt="PASSWORD AUDIT" />
+  <img src="https://img.shields.io/badge/KALI-LINUX-171717?style=for-the-badge&labelColor=C2410C" alt="KALI LINUX" />
+  <img src="https://img.shields.io/badge/SECURITY-LAB-171717?style=for-the-badge&labelColor=C2410C" alt="SECURITY LAB" />
 </p>
 
 <p align="center">
