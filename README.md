@@ -1,16 +1,23 @@
+<h1 align="center">Networkwalks · Week 03</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=Networkwalks%20%C2%B7%20Week%2003&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=PASSWORD%20SECURITY%20%C2%B7%20CONTROLLED%20LAB&descAlignY=70&descSize=14" alt="Networkwalks · Week 03 — PASSWORD SECURITY · CONTROLLED LAB" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=PASSWORD-SECURITY%20%20%C2%B7%20%20HASHCAT%20%20%C2%B7%20%20JOHN-THE-RIPPER%20%20%C2%B7%20%20KALI-LINUX" alt="password-security, hashcat, john-the-ripper, kali-linux" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
-  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
-  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/PASSWORD-SECURITY-171717?style=for-the-badge&labelColor=E53935" alt="password-security" />
+  <img src="https://img.shields.io/badge/HASHCAT-171717?style=for-the-badge&labelColor=E53935" alt="hashcat" />
+  <img src="https://img.shields.io/badge/JOHN-THE-RIPPER-171717?style=for-the-badge&labelColor=E53935" alt="john-the-ripper" />
+  <img src="https://img.shields.io/badge/KALI-LINUX-171717?style=for-the-badge&labelColor=E53935" alt="kali-linux" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
 </p>
 
 ---
 
-**Networkwalks Academy — Cybersecurity & Ethical Hacking Internship**
+*Networkwalks Academy — Cybersecurity & Ethical Hacking Internship**
 
 ![Status](https://img.shields.io/badge/status-complete-brightgreen)
 ![Internship](https://img.shields.io/badge/internship-Networkwalks%20Academy-blue)
