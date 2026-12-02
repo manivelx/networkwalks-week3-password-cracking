@@ -1,4 +1,14 @@
-# Week 3 — Password Cracking
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=Networkwalks%20%C2%B7%20Week%2003&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=PASSWORD%20SECURITY%20%C2%B7%20CONTROLLED%20LAB&descAlignY=70&descSize=14" alt="Networkwalks · Week 03 — PASSWORD SECURITY · CONTROLLED LAB" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
+  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
+  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+</p>
+
+---
 
 **Networkwalks Academy — Cybersecurity & Ethical Hacking Internship**
 
