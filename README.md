@@ -1,18 +1,4 @@
-<p align="center">
-  <img src="./readme-banner.svg" alt="Networkwalks · Week 03 — PASSWORD RECOVERY · HASH ANALYSIS · CONTROLLED LABS" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/John_the_Ripper-171717?style=for-the-badge&labelColor=C2410C" alt="John the Ripper" />
-  <img src="https://img.shields.io/badge/Password_Auditing-171717?style=for-the-badge&labelColor=C2410C" alt="Password Auditing" />
-  <img src="https://img.shields.io/badge/Kali_Linux-171717?style=for-the-badge&labelColor=C2410C" alt="Kali Linux" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
-</p>
-
----
+# Week 3 — Password Cracking
 
 **Networkwalks Academy — Cybersecurity & Ethical Hacking Internship**
 
