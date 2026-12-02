@@ -17,7 +17,7 @@
 
 ---
 
-*Networkwalks Academy — Cybersecurity & Ethical Hacking Internship**
+**Networkwalks Academy — Cybersecurity & Ethical Hacking Internship**
 
 ![Status](https://img.shields.io/badge/status-complete-brightgreen)
 ![Internship](https://img.shields.io/badge/internship-Networkwalks%20Academy-blue)
